@@ -1,0 +1,116 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f9fafb;
+  color: #1a1a1a;
+  padding: 2rem;
+  line-height: 1.6;
+  margin: 0;
+
+  /* Centraliza horizontalmente o grid */
+  display: flex;
+  justify-content: center;
+}
+
+/* Título */
+.page-title {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 3rem;
+  width: 100%;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Grid 2x2 fixo */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  gap: 2.5rem;
+  max-width: 900px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Post simples, sem card */
+.post {
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+  color: #1a1a1a;
+}
+
+.post h2 {
+  font-size: 1.4rem;
+  color: #100085;
+  margin-bottom: 0.5rem;
+}
+
+.post-meta {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.post p {
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+/* Comentários com linha azul única */
+.comments {
+  border-left: 3px solid #3498db;
+  padding-left: 1rem;
+  margin-left: 0.3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.comment {
+  margin-bottom: 0.6rem;
+  padding-left: 0;
+  color: #555;
+}
+
+.comment:last-child {
+  margin-bottom: 0;
+}
+
+.comment-author {
+  font-size: 0.85rem;
+  color: #777;
+  display: block;
+  margin-top: 0.4rem;
+}
+
+/* Loading / erro centralizado */
+.center-message {
+  text-align: center;
+  margin-top: 25vh;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.center-message.error {
+  color: #e74c3c;
+}
+
+/* Responsivo - 1 coluna no mobile */
+@media (max-width: 700px) {
+  body {
+    padding: 1rem;
+    display: block; /* remove flex para evitar cortes */
+  }
+
+  .page-title {
+    max-width: 100%;
+    padding: 0 1rem;
+  }
+
+  .posts-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+}
